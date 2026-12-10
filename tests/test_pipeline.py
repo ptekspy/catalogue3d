@@ -57,7 +57,7 @@ class PipelineTest(unittest.TestCase):
         self.stop()
         # Simulate a process exit after claiming the job and before publishing its result.
         with closing(sqlite3.connect(self.data / "jobs.sqlite3")) as db:
-            db.execute("UPDATE jobs SET state='running', stl=NULL")
+            db.execute("UPDATE jobs SET state='running', artifact=NULL")
             db.commit()
         self.start()
         status = self.status(path)
@@ -84,3 +84,45 @@ class PipelineTest(unittest.TestCase):
             urlopen(self.base + path + "/model.stl", timeout=3)
         self.assertEqual(caught.exception.code, 409)
         caught.exception.close()
+
+    def test_photo_jobs(self):
+        from io import BytesIO
+        from PIL import Image
+
+        buf = BytesIO()
+        with Image.open(ROOT / "examples/ring.png") as image:
+            image.save(buf, "JPEG")
+        path = self.submit(buf.getvalue(), "image/jpeg")
+        result = self.status(path)
+        self.assertEqual(result["units"], "relative")
+        with urlopen(self.base + result["heatmap_url"], timeout=3) as response:
+            self.assertEqual(response.headers.get_content_type(), "image/png")
+            with Image.open(BytesIO(response.read())) as heatmap:
+                self.assertEqual(heatmap.size, (256, 192))
+                self.assertEqual(heatmap.mode, "RGBA")
+        with closing(sqlite3.connect(self.data / "jobs.sqlite3")) as db:
+            self.assertEqual(db.execute("SELECT length(payload) FROM jobs").fetchone()[0], 0)
+        with self.assertRaises(HTTPError) as wrong_type:
+            self.submit(buf.getvalue(), "image/png")
+        self.assertEqual(wrong_type.exception.code, 400)
+        wrong_type.exception.close()
+        with self.assertRaises(HTTPError) as wrong_artifact:
+            urlopen(self.base + path + "/model.stl", timeout=3)
+        self.assertEqual(wrong_artifact.exception.code, 404)
+        wrong_artifact.exception.close()
+
+    def test_upgrade_keeps_old_stl_jobs(self):
+        self.stop()
+        with closing(sqlite3.connect(self.data / "jobs.sqlite3")) as db:
+            db.execute("DROP TABLE jobs")
+            db.execute("""CREATE TABLE jobs (id TEXT PRIMARY KEY, observations TEXT NOT NULL,
+                          state TEXT NOT NULL, reason TEXT, stl BLOB)""")
+            db.execute("INSERT INTO jobs VALUES (?, ?, 'running', NULL, NULL)",
+                       ("a" * 32, '[{"width": 10, "depth": 20, "height": 30}]'))
+            db.execute("INSERT INTO jobs VALUES (?, '[]', 'ready', NULL, ?)", ("b" * 32, b"old model"))
+            db.commit()
+        self.start()
+        self.assertEqual(self.status("/jobs/" + "a" * 32)["state"], "ready")
+        old = self.status("/jobs/" + "b" * 32)
+        with urlopen(self.base + old["model_url"], timeout=3) as response:
+            self.assertEqual(response.read(), b"old model")
