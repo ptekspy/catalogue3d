@@ -1,0 +1,20 @@
+@import url('../base.css');
+body { background: #f9f5ed; color: #251e1a; font-family: Georgia,serif; }
+header, main, footer { width: min(92%,1460px); margin: auto; }
+header, footer { display: flex; justify-content: space-between; align-items: center; border-bottom: 3px double; padding: .8rem 0; }
+header a { font: bold clamp(2rem,4vw,3.8rem)/1.05 Georgia,serif; letter-spacing: -.085em; text-decoration: none; }
+header span, .headline p, figcaption, footer, h2, dt { font: .78rem/1.5 system-ui,sans-serif; }
+.headline { text-align: center; border-bottom: 1px solid; padding: 1.3rem 0; }
+.headline p, h2 { letter-spacing: .12em; text-transform: uppercase; color: #8c3524; }
+h1 { font: normal clamp(3rem,6.5vw,6.7rem)/1 Georgia,serif; margin: .1em 0; letter-spacing: -.055em; }
+.columns { display: grid; grid-template-columns: 1fr 2.1fr .75fr; gap: 2vw; padding: 1.5rem 0; }
+.notes { border-right: 1px solid #aa9e90; padding-right: 1.5vw; }
+.notes p { line-height: 1.55; }
+.lead::first-letter { float: left; padding-right: .12em; font: 3.4rem/.95 Georgia,serif; }
+figure #product-photo { height: clamp(260px,44vh,570px); background: #e8e2d7; }
+figcaption { margin-top: .5rem; }
+aside { border-left: 1px solid #aa9e90; padding-left: 1.5vw; }
+dt { text-transform: capitalize; } dd { font-size: 1.3rem; padding: .25em 0 .7em; }
+.views { justify-content: center; padding: .6rem 0; }
+footer { border-top: 1px solid; border-bottom: none; margin-top: 1.5rem; }
+@media(max-width:700px) { header span { font-size: .65rem; } .columns { grid-template-columns: 2fr 1fr; } figure { grid-row: 1; grid-column: 1/-1; } .notes, aside { border: 0; } }

@@ -104,6 +104,10 @@ The parser reads numeric width, depth and height from one Schema.org Product per
 
 Each directory contains sanitised Argos, Amazon UK, and Currys Business HTML fixtures with retailer and photo links. Use PII-free files that you have permission to process.
 
+## Offline product websites
+
+Open [the catalogue index](catalogues/index.html) in a browser from the extracted repository. Five example sites present the same ten household products in different layouts. Each page includes three local CC0 photographs and structured dimensions for the catalogue pipeline. The [catalogue guide](catalogues/README.md) covers browsing, CPU photo previews, HTML submissions and rebuilding each stack. [Photo credits and licence](catalogues/images/ATTRIBUTION.md) accompany the image files.
+
 ## Status and troubleshooting
 
 | Result | Meaning |

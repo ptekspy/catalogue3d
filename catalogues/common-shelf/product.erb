@@ -1,0 +1,7 @@
+<header><a href="../index.html">Common Shelf</a><a href="../index.html">Browse objects ↗</a></header>
+<main><section class="hero"><div class="copy"><p><%= h(p['category']) %></p><h1><%= h(p['name']) %></h1>
+<div class="pager"><a href="<%= h(p['previous']) %>">← Previous</a><a href="<%= h(p['next']) %>">Next object →</a></div></div>
+<figure><%= p['hero'] %></figure></section>
+<section class="details"><article><h2>About this object</h2><p><%= h(p['description']) %></p><p><strong>Material</strong> · <%= h(p['material']) %></p></article>
+<section><h2>How it measures</h2><dl><% %w[width depth height].each do |axis| %><div><dt><%= h(axis.capitalize) %></dt><dd><%= h(p[axis]) %> <small>mm</small></dd></div><% end %></dl></section></section>
+<h2>Photo shelf</h2><%= p['gallery'] %></main>

@@ -1,0 +1,18 @@
+@import url('../base.css');
+body { background: #141318; color: #f5edf0; }
+header { display: flex; align-items: baseline; justify-content: space-between; padding: 1rem 5vw; border-bottom: 1px solid #625b65; }
+header a { text-decoration: none; font: italic 2.4rem Georgia,serif; }
+header span, small, dt { color: #d7b8c5; }
+main { max-width: 1450px; margin: auto; padding: 1.5rem 5vw 3rem; }
+.heading { display: flex; justify-content: space-between; align-items: end; gap: 1rem; }
+h1 { margin: .12em 0 .32em; font: normal clamp(2.8rem,5.3vw,5.5rem)/1.05 Georgia,serif; }
+.heading nav { display: flex; gap: .5rem; margin-bottom: 1rem; }
+.heading nav a { text-decoration: none; border: 1px solid #928494; padding: .45rem .7rem; border-radius: 50%; }
+.lightbox { display: grid; grid-template-columns: minmax(0,1fr) 8rem; gap: 1rem; padding: 1rem; background: #232128; }
+figure { height: clamp(280px,53vh,660px); background: #1b1a1d; }
+.views { align-content: center; flex-direction: column; }
+.views a { color: #f7d9e8; }
+.caption { display: grid; grid-template-columns: 1.3fr 1fr; gap: 6vw; align-items: start; margin-top: 1.3rem; }
+.caption p { font: 1.25rem/1.5 Georgia,serif; margin: 0; }
+dl { display: grid; grid-template-columns: 5rem 1fr; gap: .4rem; font-size: .88rem; }
+@media(max-width:680px) { .lightbox, .caption { grid-template-columns: 1fr; } .views { flex-direction: row; } .lightbox { padding: .5rem; } .views a { width: 5.4rem; } }

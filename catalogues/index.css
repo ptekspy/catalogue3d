@@ -1,0 +1,10 @@
+@import url('base.css');
+body { background: #f1efe6; color: #252c27; }
+main { max-width: 1500px; margin: auto; padding: 4vw; }
+h1 { font: normal clamp(3.2rem,7vw,7rem)/1 Georgia,serif; letter-spacing: -.065em; margin: .3em 0; }
+p { margin-bottom: 2.5rem; }
+main > div { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,215px),1fr)); gap: 1rem; }
+section { border-top: 5px solid #394d3b; padding: .5rem 1rem 1rem; background: #fffdf6; }
+section:nth-child(2) { border-color: #17666a; } section:nth-child(3) { border-color: #765169; }
+section:nth-child(4) { border-color: #cc8070; } section:nth-child(5) { border-color: #923b28; }
+h2 { font: 1.7rem Georgia,serif; } ul { list-style: none; padding: 0; } li { margin: .65rem 0; }

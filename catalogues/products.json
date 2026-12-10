@@ -1,0 +1,352 @@
+[
+  {
+    "slug": "side-chair",
+    "name": "Mahogany side chair",
+    "category": "Seating",
+    "material": "mahogany",
+    "date": "c. 1900",
+    "width": 461,
+    "depth": 495,
+    "height": 965,
+    "source_title": "Side Chair",
+    "accession": "1982.4",
+    "record": "https://www.clevelandart.org/art/1982.4",
+    "api": "https://openaccess-api.clevelandart.org/api/artworks/150985",
+    "license": "CC0-1.0",
+    "measurements": "Overall: 96.5 x 46.1 x 49.5 cm (38 x 18 1/8 x 19 1/2 in.)",
+    "description": "A curved top rail and a pair of crossed struts frame an open back. The slender legs taper below the flat seat.",
+    "sku": "HW-001",
+    "views": [
+      {
+        "file": "side-chair.jpg",
+        "label": "Front",
+        "original": "https://openaccess-cdn.clevelandart.org/1982.4/1982.4_web.jpg"
+      },
+      {
+        "file": "side-chair-2.jpg",
+        "label": "Three-quarter",
+        "original": "https://openaccess-cdn.clevelandart.org/1982.4/1982.4_alt0_web.jpg"
+      },
+      {
+        "file": "side-chair-3.jpg",
+        "label": "Side",
+        "original": "https://openaccess-cdn.clevelandart.org/1982.4/1982.4_alt1_web.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "writing-desk",
+    "name": "Marquetry writing desk",
+    "category": "Furniture",
+    "material": "Oak with straw marquetry",
+    "date": "c. 1750–75",
+    "width": 762,
+    "depth": 445,
+    "height": 972,
+    "source_title": "Ladies Writing Desk",
+    "accession": "1942.40",
+    "record": "https://www.clevelandart.org/art/1942.40",
+    "api": "https://openaccess-api.clevelandart.org/api/artworks/122107",
+    "license": "CC0-1.0",
+    "measurements": "Overall: 97.2 x 76.2 x 44.5 cm (38 1/4 x 30 x 17 1/2 in.)",
+    "description": "A sloping writing surface sits above four curved legs. Straw marquetry covers the top and the drawer fronts.",
+    "sku": "HW-002",
+    "views": [
+      {
+        "file": "writing-desk.jpg",
+        "label": "Three-quarter",
+        "original": "https://openaccess-cdn.clevelandart.org/1942.40/1942.40_web.jpg"
+      },
+      {
+        "file": "writing-desk-2.jpg",
+        "label": "Front",
+        "original": "https://openaccess-cdn.clevelandart.org/1942.40/1942.40_alt2_web.jpg"
+      },
+      {
+        "file": "writing-desk-3.jpg",
+        "label": "Side",
+        "original": "https://openaccess-cdn.clevelandart.org/1942.40/1942.40_alt3_web.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "marquetry-cabinet",
+    "name": "Marquetry cabinet",
+    "category": "Storage",
+    "material": "ebony, marquetry in metal and tortoise shell",
+    "date": "c. 1690",
+    "width": 1176,
+    "depth": 500,
+    "height": 1013,
+    "source_title": "Cabinet",
+    "accession": "1949.539",
+    "record": "https://www.clevelandart.org/art/1949.539",
+    "api": "https://openaccess-api.clevelandart.org/api/artworks/127221",
+    "license": "CC0-1.0",
+    "measurements": "Overall: 101.3 x 117.6 x 50 cm (39 7/8 x 46 5/16 x 19 11/16 in.)",
+    "description": "A central door divides two banks of small drawers. Bright metal inlay stands out against the dark cabinet.",
+    "sku": "HW-003",
+    "views": [
+      {
+        "file": "marquetry-cabinet.jpg",
+        "label": "Front",
+        "original": "https://openaccess-cdn.clevelandart.org/1949.539/1949.539_web.jpg"
+      },
+      {
+        "file": "marquetry-cabinet-2.jpg",
+        "label": "Three-quarter",
+        "original": "https://openaccess-cdn.clevelandart.org/1949.539/1949.539_alt1_web.jpg"
+      },
+      {
+        "file": "marquetry-cabinet-3.jpg",
+        "label": "Back",
+        "original": "https://openaccess-cdn.clevelandart.org/1949.539/1949.539_alt5_web.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "peacock-lamp",
+    "name": "Peacock table lamp",
+    "category": "Lighting",
+    "material": "Leaded glass, bronze",
+    "date": "c. 1902",
+    "width": 480,
+    "depth": 480,
+    "height": 650,
+    "source_title": "Peacock Table Lamp",
+    "accession": "2018.281",
+    "record": "https://www.clevelandart.org/art/2018.281",
+    "api": "https://openaccess-api.clevelandart.org/api/artworks/93149",
+    "license": "CC0-1.0",
+    "measurements": "Diameter: 48 cm (18 7/8 in.); Overall: 65 cm (25 9/16 in.)",
+    "description": "A spreading leaded-glass shade sits on a patinated bronze base. Bands of blue and green glass form the eye-like pattern.",
+    "sku": "HW-004",
+    "views": [
+      {
+        "file": "peacock-lamp.jpg",
+        "label": "Overall",
+        "original": "https://openaccess-cdn.clevelandart.org/2018.281/2018.281_web.jpg"
+      },
+      {
+        "file": "peacock-lamp-2.jpg",
+        "label": "Shade from above",
+        "original": "https://openaccess-cdn.clevelandart.org/2018.281/2018.281_alt1_web.jpg"
+      },
+      {
+        "file": "peacock-lamp-3.jpg",
+        "label": "Shade removed",
+        "original": "https://openaccess-cdn.clevelandart.org/2018.281/2018.281_alt0_web.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "tall-clock",
+    "name": "Tall clock",
+    "category": "Timepieces",
+    "material": "mahogany, teak with dial faces of gilded and patinated metal, glass",
+    "date": "c. 1880",
+    "width": 660,
+    "depth": 365,
+    "height": 2473,
+    "source_title": "Tall Clock",
+    "accession": "1992.70",
+    "record": "https://www.clevelandart.org/art/1992.70",
+    "api": "https://openaccess-api.clevelandart.org/api/artworks/156855",
+    "license": "CC0-1.0",
+    "measurements": "Overall: 247.3 x 66 x 36.5 cm (97 3/8 x 26 x 14 3/8 in.)",
+    "description": "A narrow wooden case encloses the pendulum below a round dial. The stepped cornice gives the clock a broad crown.",
+    "sku": "HW-005",
+    "views": [
+      {
+        "file": "tall-clock.jpg",
+        "label": "Three-quarter",
+        "original": "https://openaccess-cdn.clevelandart.org/1992.70/1992.70_web.jpg"
+      },
+      {
+        "file": "tall-clock-2.jpg",
+        "label": "Front",
+        "original": "https://openaccess-cdn.clevelandart.org/1992.70/1992.70_alt0_web.jpg"
+      },
+      {
+        "file": "tall-clock-3.jpg",
+        "label": "Dial detail",
+        "original": "https://openaccess-cdn.clevelandart.org/1992.70/1992.70_alt2_web.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "gilded-stool",
+    "name": "Gilded stool",
+    "category": "Seating",
+    "material": "carved and gilded wood",
+    "date": "1786–87",
+    "width": 717,
+    "depth": 515,
+    "height": 448,
+    "source_title": "Stool",
+    "accession": "1954.385.2",
+    "record": "https://www.clevelandart.org/art/1954.385.2",
+    "api": "https://openaccess-api.clevelandart.org/api/artworks/131813",
+    "license": "CC0-1.0",
+    "measurements": "Overall: 44.8 x 71.7 x 51.5 cm (17 5/8 x 28 1/4 x 20 1/4 in.)",
+    "description": "A wide upholstered cushion rests on crossed legs. Carved scrolls meet at a circular boss below the seat.",
+    "sku": "HW-006",
+    "views": [
+      {
+        "file": "gilded-stool.jpg",
+        "label": "Front",
+        "original": "https://openaccess-cdn.clevelandart.org/1954.385.2/1954.385.2_web.jpg"
+      },
+      {
+        "file": "gilded-stool-2.jpg",
+        "label": "Three-quarter",
+        "original": "https://openaccess-cdn.clevelandart.org/1954.385.2/1954.385.2_alt1_web.jpg"
+      },
+      {
+        "file": "gilded-stool-3.jpg",
+        "label": "Carving detail",
+        "original": "https://openaccess-cdn.clevelandart.org/1954.385.2/1954.385.2_alt2_web.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "prestige-chair",
+    "name": "Prestige chair",
+    "category": "Seating",
+    "material": "Wood and paint",
+    "date": "1800s",
+    "width": 533,
+    "depth": 445,
+    "height": 807,
+    "source_title": "Prestige Chair",
+    "accession": "1983.33",
+    "record": "https://www.clevelandart.org/art/1983.33",
+    "api": "https://openaccess-api.clevelandart.org/api/artworks/151452",
+    "license": "CC0-1.0",
+    "measurements": "Overall: 80.7 x 53.3 x 44.5 cm (31 3/4 x 21 x 17 1/2 in.)",
+    "description": "Carved figures fill the open back and support the circular seat. Traces of paint pick out details in the wood.",
+    "sku": "HW-007",
+    "views": [
+      {
+        "file": "prestige-chair.jpg",
+        "label": "Front",
+        "original": "https://openaccess-cdn.clevelandart.org/1983.33/1983.33_web.jpg"
+      },
+      {
+        "file": "prestige-chair-2.jpg",
+        "label": "Three-quarter",
+        "original": "https://openaccess-cdn.clevelandart.org/1983.33/1983.33_alt0_web.jpg"
+      },
+      {
+        "file": "prestige-chair-3.jpg",
+        "label": "Back",
+        "original": "https://openaccess-cdn.clevelandart.org/1983.33/1983.33_alt2_web.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "tea-bowl",
+    "name": "Stoneware tea bowl",
+    "category": "Tableware",
+    "material": "Stoneware with black “hare’s fur” glaze and metal-bound rim, Jian ware",
+    "date": "1100s–1200s",
+    "width": 178,
+    "depth": 178,
+    "height": 87,
+    "source_title": "Tea Bowl",
+    "accession": "1948.206",
+    "record": "https://www.clevelandart.org/art/1948.206",
+    "api": "https://openaccess-api.clevelandart.org/api/artworks/125978",
+    "license": "CC0-1.0",
+    "measurements": "Diameter: 17.8 cm (7 in.); Overall: 8.7 cm (3 7/16 in.)",
+    "description": "A dark glaze covers the sloping sides of this shallow tea bowl. A narrow band of metal defines its rim.",
+    "sku": "HW-008",
+    "views": [
+      {
+        "file": "tea-bowl.jpg",
+        "label": "Profile",
+        "original": "https://openaccess-cdn.clevelandart.org/1948.206/1948.206_web.jpg"
+      },
+      {
+        "file": "tea-bowl-2.jpg",
+        "label": "From above",
+        "original": "https://openaccess-cdn.clevelandart.org/1948.206/1948.206_alt3_web.jpg"
+      },
+      {
+        "file": "tea-bowl-3.jpg",
+        "label": "Underside",
+        "original": "https://openaccess-cdn.clevelandart.org/1948.206/1948.206_alt4_web.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "potpourri-vase",
+    "name": "Lidded potpourri vase",
+    "category": "Vessels",
+    "material": "soft-paste porcelain",
+    "date": "c. 1750",
+    "width": 159,
+    "depth": 105,
+    "height": 172,
+    "source_title": "Potpourri Vase with Cover",
+    "accession": "1966.233",
+    "record": "https://www.clevelandart.org/art/1966.233",
+    "api": "https://openaccess-api.clevelandart.org/api/artworks/142466",
+    "license": "CC0-1.0",
+    "measurements": "Overall: 17.2 x 15.9 x 10.5 cm (6 3/4 x 6 1/4 x 4 1/8 in.)",
+    "description": "Small raised leaves cover the lidded porcelain vessel. A reclining figure supports it on one side.",
+    "sku": "HW-009",
+    "views": [
+      {
+        "file": "potpourri-vase.jpg",
+        "label": "Three-quarter",
+        "original": "https://openaccess-cdn.clevelandart.org/1966.233/1966.233_web.jpg"
+      },
+      {
+        "file": "potpourri-vase-2.jpg",
+        "label": "Opposite side",
+        "original": "https://openaccess-cdn.clevelandart.org/1966.233/1966.233_alt1_web.jpg"
+      },
+      {
+        "file": "potpourri-vase-3.jpg",
+        "label": "End view",
+        "original": "https://openaccess-cdn.clevelandart.org/1966.233/1966.233_alt2_web.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "three-part-pitcher",
+    "name": "Three-part pitcher",
+    "category": "Tableware",
+    "material": "earthenware, unglazed slip",
+    "date": "c. 800–700 BCE",
+    "width": 170,
+    "depth": 215,
+    "height": 181,
+    "source_title": "Three-Part Pitcher",
+    "accession": "1942.1081",
+    "record": "https://www.clevelandart.org/art/1942.1081",
+    "api": "https://openaccess-api.clevelandart.org/api/artworks/121205",
+    "license": "CC0-1.0",
+    "measurements": "Overall: 18.1 x 17 x 21.5 cm (7 1/8 x 6 11/16 x 8 7/16 in.)",
+    "description": "Three rounded chambers share a single arched handle. Bands of slip follow the curves of the earthenware body.",
+    "sku": "HW-010",
+    "views": [
+      {
+        "file": "three-part-pitcher.jpg",
+        "label": "Three-quarter",
+        "original": "https://openaccess-cdn.clevelandart.org/1942.1081/1942.1081_web.jpg"
+      },
+      {
+        "file": "three-part-pitcher-2.jpg",
+        "label": "Side",
+        "original": "https://openaccess-cdn.clevelandart.org/1942.1081/1942.1081_alt1_web.jpg"
+      },
+      {
+        "file": "three-part-pitcher-3.jpg",
+        "label": "End view",
+        "original": "https://openaccess-cdn.clevelandart.org/1942.1081/1942.1081_alt2_web.jpg"
+      }
+    ]
+  }
+]
